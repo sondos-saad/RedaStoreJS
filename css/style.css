@@ -330,3 +330,15 @@ header .bottom_header .nav_links li.active a{
     background: transparent;
 }
 
+/* product cart style */
+.mySwiper{
+    overflow: hidden;
+}
+.product{
+    background-color: white;
+    padding: 20px 20px;
+    box-shadow: 5px 5px 10px #94949428;
+    border: 1px solid var(--border_color);
+    border-radius: 5px;
+}
+
